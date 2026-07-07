@@ -1,0 +1,6 @@
+ERROR_PATTERN,DATASET_PATTERN,CAUSE,RESOLUTION,DEFAULT_SEVERITY,CAN_WAIT_DEFAULT
+%timeout%,%,Transient connectivity or warehouse queuing,Retry the load; if it fails twice check warehouse load and source availability,MEDIUM,TRUE
+%file not found%,%,Source system did not deliver the file,Contact the source system owner; check SLA delivery time before escalating,MEDIUM,TRUE
+%duplicate%,%,File pushed twice for the same COBID,Usually safe - confirm reload rules allow it and check for a later SUCCESS,LOW,TRUE
+%schema%mismatch%,%,Source changed the file layout without notice,Compare file header vs expected schema; raise change request with source team,HIGH,FALSE
+%access denied%,%,Credential or permission issue on stage/storage,Check service principal / storage key expiry,HIGH,FALSE

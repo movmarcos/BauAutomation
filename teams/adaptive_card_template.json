@@ -1,0 +1,19 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "body": [
+    { "type": "TextBlock", "size": "Large", "weight": "Bolder", "color": "Attention",
+      "text": "[HIGH] EDM position file failed schema validation" },
+    { "type": "FactSet", "facts": [
+      { "title": "Dataset", "value": "EDM_POSITIONS" },
+      { "title": "COBID", "value": "2026-07-06" },
+      { "title": "Occurrences", "value": "3" },
+      { "title": "Can wait until morning", "value": "NO - act now" },
+      { "title": "Confidence", "value": "0.85" } ] },
+    { "type": "TextBlock", "wrap": true,
+      "text": "**Probable cause:** Source added a new column without notice; loader rejected all rows." },
+    { "type": "TextBlock", "wrap": true,
+      "text": "**Recommended action:** Compare file header vs expected schema; known error KE-4 has the fix." }
+  ]
+}

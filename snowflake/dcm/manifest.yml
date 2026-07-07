@@ -1,0 +1,11 @@
+# Snowflake DCM project manifest
+# Deploy:  EXECUTE DCM PROJECT <db>.TRIAGE.BAU_TRIAGE_PROJECT DEPLOY;
+# Files apply in listed order.
+manifest_version: 1
+
+include_definitions:
+  - definitions/01_schema.sql
+  - definitions/02_source_views.sql
+  - definitions/03_stream_integration.sql
+  - definitions/04_procedures.sql
+  - definitions/05_tasks.sql

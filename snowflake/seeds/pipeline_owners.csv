@@ -1,0 +1,5 @@
+DATASET_PATTERN,SOURCE_SYSTEM,OWNER_NAME,OWNER_CONTACT,REGION,CRITICALITY,SLA_NOTE
+EDM%,EDM,TBD,tbd@company.com,EMEA,HIGH,Must load before 07:00 London
+OrgManager%,OrgManager,TBD,tbd@company.com,EMEA,MEDIUM,Daily by 09:00 London
+IDM%,IDM,TBD,tbd@company.com,EMEA,MEDIUM,Daily by 09:00 London
+%,DEFAULT,Data Platform Team,platform@company.com,EMEA,MEDIUM,Best effort

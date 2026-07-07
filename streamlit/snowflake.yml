@@ -1,0 +1,16 @@
+# Deploy with Snowflake CLI:  snow streamlit deploy --replace
+definition_version: 2
+entities:
+  bau_triage_dashboard:
+    type: streamlit
+    identifier:
+      name: BAU_TRIAGE_DASHBOARD
+      schema: TRIAGE
+    stage: TRIAGE.STREAMLIT_STAGE
+    query_warehouse: <YOUR_WAREHOUSE>          # TODO
+    main_file: triage_dashboard.py
+    pages_dir: pages/
+    artifacts:
+      - triage_dashboard.py
+      - pages/
+      - common/
